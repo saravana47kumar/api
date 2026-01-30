@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Kids Cotton Striped T-Shirt",
+      "category": "kids",
+      "image": "https://raw.githubusercontent.com/<username>/mock-ecom-api/main/images/kids/k_1.jpg",
+      "new_price": 40,
+      "old_price": 65
+    },
+    {
+      "id": 2,
+      "name": "Kids Denim Jacket",
+      "category": "kids",
+      "image": "https://raw.githubusercontent.com/<username>/mock-ecom-api/main/images/kids/k_2.jpg",
+      "new_price": 55,
+      "old_price": 90
+    }
+  ]
+}
