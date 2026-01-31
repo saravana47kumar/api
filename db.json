@@ -2,19 +2,437 @@
   "products": [
     {
       "id": 1,
-      "name": "Kids Cotton Striped T-Shirt",
-      "category": "kids",
-      "image": "https://raw.githubusercontent.com/<username>/mock-ecom-api/main/images/kids/k_1.jpg",
-      "new_price": 40,
-      "old_price": 65
+      "title": "Kids Cotton Striped T-Shirt",
+      "price": 40,
+      "description": "Soft cotton striped t-shirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_1.jpg",
+      "rating": { "rate": 4.4, "count": 120 }
     },
     {
       "id": 2,
-      "name": "Kids Denim Jacket",
-      "category": "kids",
-      "image": "https://raw.githubusercontent.com/<username>/mock-ecom-api/main/images/kids/k_2.jpg",
-      "new_price": 55,
-      "old_price": 90
+      "title": "Kids Denim Jacket",
+      "price": 55,
+      "description": "Stylish denim jacket for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_2.jpg",
+      "rating": { "rate": 4.6, "count": 98 }
+    },
+    {
+      "id": 3,
+      "title": "Kids Printed Hoodie",
+      "price": 45,
+      "description": "Warm printed hoodie for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_3.jpg",
+      "rating": { "rate": 4.5, "count": 105 }
+    },
+    {
+      "id": 4,
+      "title": "Kids Cotton Shorts",
+      "price": 30,
+      "description": "Comfortable cotton shorts for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_4.jpg",
+      "rating": { "rate": 4.2, "count": 90 }
+    },
+    {
+      "id": 5,
+      "title": "Kids Full Sleeve Sweatshirt",
+      "price": 50,
+      "description": "Full sleeve sweatshirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_5.jpg",
+      "rating": { "rate": 4.6, "count": 110 }
+    },
+    {
+      "id": 6,
+      "title": "Kids Casual Polo Shirt",
+      "price": 42,
+      "description": "Casual polo t-shirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_6.jpg",
+      "rating": { "rate": 4.3, "count": 100 }
+    },
+    {
+      "id": 7,
+      "title": "Kids Cotton Joggers",
+      "price": 38,
+      "description": "Soft cotton joggers for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_7.jpg",
+      "rating": { "rate": 4.4, "count": 95 }
+    },
+    {
+      "id": 8,
+      "title": "Kids Lightweight Jacket",
+      "price": 60,
+      "description": "Lightweight jacket for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_8.jpg",
+      "rating": { "rate": 4.5, "count": 108 }
+    },
+    {
+      "id": 9,
+      "title": "Kids Printed Summer Dress",
+      "price": 48,
+      "description": "Printed summer dress for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_9.jpg",
+      "rating": { "rate": 4.6, "count": 130 }
+    },
+    {
+      "id": 10,
+      "title": "Kids Colorblocked Sweatshirt",
+      "price": 52,
+      "description": "Colorblocked sweatshirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_10.jpg",
+      "rating": { "rate": 4.5, "count": 115 }
+    },
+    {
+      "id": 11,
+      "title": "Kids Casual Cotton Pants",
+      "price": 44,
+      "description": "Casual cotton pants for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_11.jpg",
+      "rating": { "rate": 4.3, "count": 100 }
+    },
+    {
+      "id": 12,
+      "title": "Kids Stylish Hoodie",
+      "price": 58,
+      "description": "Stylish hoodie with soft fabric.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_12.jpg",
+      "rating": { "rate": 4.7, "count": 140 }
+    },
+    {
+      "id": 13,
+      "title": "Kids Printed Shirt",
+      "price": 36,
+      "description": "Printed cotton shirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_13.jpg",
+      "rating": { "rate": 4.4, "count": 105 }
+    },
+    {
+      "id": 14,
+      "title": "Kids Cotton Skirt",
+      "price": 33,
+      "description": "Cotton skirt for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_14.jpg",
+      "rating": { "rate": 4.2, "count": 90 }
+    },
+    {
+      "id": 15,
+      "title": "Kids Graphic Tee",
+      "price": 28,
+      "description": "Graphic printed tee for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_15.jpg",
+      "rating": { "rate": 4.1, "count": 85 }
+    },
+    {
+      "id": 16,
+      "title": "Kids Full Zip Jacket",
+      "price": 62,
+      "description": "Full zip jacket for kids.",
+      "category": "kids clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/k_16.jpg",
+      "rating": { "rate": 4.6, "count": 125 }
+    },
+
+    {
+      "id": 17,
+      "title": "Men Slim Fit Casual Shirt",
+      "price": 80,
+      "description": "Slim fit casual shirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_1.jpg",
+      "rating": { "rate": 4.5, "count": 200 }
+    },
+    {
+      "id": 18,
+      "title": "Men Solid Bomber Jacket",
+      "price": 95,
+      "description": "Solid bomber jacket for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_2.jpg",
+      "rating": { "rate": 4.6, "count": 180 }
+    },
+    {
+      "id": 19,
+      "title": "Men Formal White Shirt",
+      "price": 70,
+      "description": "Formal white shirt for office wear.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_3.jpg",
+      "rating": { "rate": 4.4, "count": 160 }
+    },
+    {
+      "id": 20,
+      "title": "Men Casual Round Neck Tee",
+      "price": 45,
+      "description": "Round neck casual t-shirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_4.jpg",
+      "rating": { "rate": 4.3, "count": 140 }
+    },
+    {
+      "id": 21,
+      "title": "Men Denim Jacket",
+      "price": 120,
+      "description": "Classic denim jacket for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_5.jpg",
+      "rating": { "rate": 4.7, "count": 210 }
+    },
+    {
+      "id": 22,
+      "title": "Men Striped Polo T-Shirt",
+      "price": 55,
+      "description": "Striped polo t-shirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_6.jpg",
+      "rating": { "rate": 4.4, "count": 150 }
+    },
+    {
+      "id": 23,
+      "title": "Men Slim Fit Jeans",
+      "price": 95,
+      "description": "Slim fit jeans for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_7.jpg",
+      "rating": { "rate": 4.6, "count": 190 }
+    },
+    {
+      "id": 24,
+      "title": "Men Checked Casual Shirt",
+      "price": 75,
+      "description": "Checked casual shirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_8.jpg",
+      "rating": { "rate": 4.5, "count": 165 }
+    },
+    {
+      "id": 25,
+      "title": "Men Hooded Sweatshirt",
+      "price": 85,
+      "description": "Hooded sweatshirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_9.jpg",
+      "rating": { "rate": 4.6, "count": 175 }
+    },
+    {
+      "id": 26,
+      "title": "Men Cotton Kurta",
+      "price": 65,
+      "description": "Traditional cotton kurta for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_10.jpg",
+      "rating": { "rate": 4.4, "count": 155 }
+    },
+    {
+      "id": 27,
+      "title": "Men Casual Shorts",
+      "price": 50,
+      "description": "Casual shorts for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_11.jpg",
+      "rating": { "rate": 4.3, "count": 130 }
+    },
+    {
+      "id": 28,
+      "title": "Men Full Sleeve Henley",
+      "price": 68,
+      "description": "Full sleeve henley t-shirt for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_12.jpg",
+      "rating": { "rate": 4.5, "count": 145 }
+    },
+    {
+      "id": 29,
+      "title": "Men Stylish Blazer",
+      "price": 150,
+      "description": "Stylish blazer for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_13.jpg",
+      "rating": { "rate": 4.7, "count": 220 }
+    },
+    {
+      "id": 30,
+      "title": "Men Cotton Track Pants",
+      "price": 60,
+      "description": "Cotton track pants for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_14.jpg",
+      "rating": { "rate": 4.4, "count": 160 }
+    },
+    {
+      "id": 31,
+      "title": "Men Sleeveless Gym Vest",
+      "price": 35,
+      "description": "Sleeveless gym vest for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_15.jpg",
+      "rating": { "rate": 4.2, "count": 120 }
+    },
+    {
+      "id": 32,
+      "title": "Men Lightweight Windbreaker",
+      "price": 110,
+      "description": "Lightweight windbreaker jacket for men.",
+      "category": "men clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/m_16.jpg",
+      "rating": { "rate": 4.6, "count": 185 }
+    },
+
+    {
+      "id": 33,
+      "title": "Women Floral Print Dress",
+      "price": 70,
+      "description": "Floral print dress for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_1.jpg",
+      "rating": { "rate": 4.6, "count": 200 }
+    },
+    {
+      "id": 34,
+      "title": "Women Peplum Hem Blouse",
+      "price": 65,
+      "description": "Peplum hem blouse for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_2.jpg",
+      "rating": { "rate": 4.5, "count": 180 }
+    },
+    {
+      "id": 35,
+      "title": "Women Maxi Evening Gown",
+      "price": 150,
+      "description": "Maxi evening gown for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_3.jpg",
+      "rating": { "rate": 4.8, "count": 240 }
+    },
+    {
+      "id": 36,
+      "title": "Women Sleeveless Summer Top",
+      "price": 55,
+      "description": "Sleeveless summer top for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_4.jpg",
+      "rating": { "rate": 4.4, "count": 160 }
+    },
+    {
+      "id": 37,
+      "title": "Women Embroidered Kurti",
+      "price": 80,
+      "description": "Embroidered kurti for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_5.jpg",
+      "rating": { "rate": 4.6, "count": 190 }
+    },
+    {
+      "id": 38,
+      "title": "Women Casual Hoodie",
+      "price": 72,
+      "description": "Casual hoodie for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_6.jpg",
+      "rating": { "rate": 4.5, "count": 170 }
+    },
+    {
+      "id": 39,
+      "title": "Women Silk Saree",
+      "price": 200,
+      "description": "Traditional silk saree for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_7.jpg",
+      "rating": { "rate": 4.9, "count": 260 }
+    },
+    {
+      "id": 40,
+      "title": "Women Casual Jumpsuit",
+      "price": 95,
+      "description": "Casual jumpsuit for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_8.jpg",
+      "rating": { "rate": 4.6, "count": 185 }
+    },
+    {
+      "id": 41,
+      "title": "Women Cotton Leggings",
+      "price": 40,
+      "description": "Comfortable cotton leggings for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_9.jpg",
+      "rating": { "rate": 4.3, "count": 150 }
+    },
+    {
+      "id": 42,
+      "title": "Women Ruffled Skirt",
+      "price": 60,
+      "description": "Ruffled skirt for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_10.jpg",
+      "rating": { "rate": 4.4, "count": 165 }
+    },
+    {
+      "id": 43,
+      "title": "Women Party Wear Top",
+      "price": 75,
+      "description": "Party wear top for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_11.jpg",
+      "rating": { "rate": 4.5, "count": 175 }
+    },
+    {
+      "id": 44,
+      "title": "Women Winter Coat",
+      "price": 180,
+      "description": "Winter coat for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_12.jpg",
+      "rating": { "rate": 4.7, "count": 210 }
+    },
+    {
+      "id": 45,
+      "title": "Women Off-Shoulder Blouse",
+      "price": 65,
+      "description": "Off-shoulder blouse for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_13.jpg",
+      "rating": { "rate": 4.4, "count": 160 }
+    },
+    {
+      "id": 46,
+      "title": "Women Long Sleeve Cardigan",
+      "price": 85,
+      "description": "Long sleeve cardigan for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_14.jpg",
+      "rating": { "rate": 4.6, "count": 185 }
+    },
+    {
+      "id": 47,
+      "title": "Women Designer Lehenga",
+      "price": 220,
+      "description": "Designer lehenga for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_15.jpg",
+      "rating": { "rate": 4.9, "count": 280 }
+    },
+    {
+      "id": 48,
+      "title": "Women Casual Tunic",
+      "price": 70,
+      "description": "Casual tunic for women.",
+      "category": "women clothing",
+      "image": "https://raw.githubusercontent.com/saravana47kumar/api/main/images/w_16.jpg",
+      "rating": { "rate": 4.5, "count": 170 }
     }
   ]
 }
